@@ -87,4 +87,11 @@ MAKEFUN_OUTPUT_DIR=/path/to/dir node main.ts
 - `assets/card-01.png` … `assets/card-15.png` — the 15 card illustrations
 - `assets/map.png` — the world map used at the bottom of the page
 - `LICENSE` — licence for this entry
-- `BUILD_NOTES.md` — sources, verified numbers, DUE vs confirmed, hashes
+- `BUILD_NOTES.md` — local build notes (sources, verified numbers, DUE
+  vs confirmed, hashes; kept out of this repo)
+
+## Submission
+
+- Built in-window on 6 Dec 2026 (session started after the 07:00 WIB
+  open); repo created after the open under `kombeltugumuda-gif`.
+- Entry for [@blank56](https://make.fun) — no entry fee, no other account.

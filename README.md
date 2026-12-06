@@ -11,22 +11,22 @@ Entry for the [news-image-20261206 bounty](https://make.fun/bounty/news-image-20
 ## What the image shows
 
 One dense broadsheet page, 1024×1024, summing up Sunday 6 December 2026
-in **43 stories across 11 regions**: Asia 8, Europe 4, N. America 4,
-Middle East 4, Africa 5, Oceania 1, Climate 2, Tech 3, Markets 4,
+in **43 stories across 11 regions**: Asia 8, Europe 3, N. America 4,
+Middle East 4, Africa 5, Oceania 1, Climate 2, Tech 4, Markets 4,
 Sport 5, Space 3.
 
 - **Masthead** — "THE WORLD IN ONE DAY" with the date in huge serif, a
   story-count line, and region chips with story counts.
 - **THE DAY IN UTC strip** — one black bar with the three lead stories:
-  the Reko Diq siege ends, Bitcoin flash-crashes to $42,000, and a
-  tunnel fire kills 26 in China.
-- **IN NUMBERS** — $42K (Bitcoin's Friday low), 8 (killed in the Reko
-  Diq siege), 14 (soldiers in the firing squad), $3.9B (liquidated in
-  24 hours), 21 (flights for booster B1088), 26 (killed in the China
+  the Reko Diq siege ends, Bitcoin sinks below $41,000, and a tunnel
+  fire kills 26 in China.
+- **IN NUMBERS** — $40.8K (Bitcoin's Saturday low), 8 (killed in the
+  Reko Diq siege), 14 (soldiers in the firing squad), $3.9B (liquidated
+  in 24 hours), 21 (flights for booster B1088), 26 (killed in the China
   tunnel fire).
-- **3 hero cards** — the Reko Diq siege ends with 8 dead; Bitcoin's
-  crash deepens to $42,000; Fort Hood shooter Nidal Hasan is executed
-  by firing squad.
+- **3 hero cards** — the Reko Diq siege ends with 8 dead; Bitcoin sinks
+  below $41K to $40,833, its lowest since January 2024; Fort Hood
+  shooter Nidal Hasan is executed by firing squad.
 - **12 illustrated cards** — a tunnel fire in Fujian, SpaceX lofts
   NROL-132 spy satellites, Gambia votes with results due tonight, Musk
   accuses Gates over USAID, the UK backs NATO downing Russian missiles,
@@ -38,7 +38,8 @@ Sport 5, Space 3.
 - **ALSO ON SUNDAY** — items 16–43 as compact numbered one-liners,
   including the SMAT final (Baroda v Andhra), the Waltz
   press-secretary pick, Henna's UNESCO listing, the US F-16 down near
-  Hormuz, and the Fed's expected rate rise on 9 Dec.
+  Hormuz, the Papua unrest toll (62, police say), and the Fed's
+  expected rate rise on 9 Dec.
 - **World map** at the bottom with 15 numbered pins (one per illustrated
   card) and a numbered legend naming each pin.
 - **DATE CHECK box** — what is new on Sunday's wires, which stories are
@@ -69,8 +70,8 @@ MAKEFUN_OUTPUT_DIR=/path/to/dir node main.ts
 
 ## Verification
 
-- `entry.png`: 1024×1024 PNG, **662,335 bytes** (under the 1 MiB limit)
-- SHA-256: `e80bfc76e6f58738af9b811cc77925eaec2d229a5a05b9f84ee09fd14eb39469`
+- `entry.png`: 1024×1024 PNG, **662,270 bytes** (under the 1 MiB limit)
+- SHA-256: `a5259e8cef0663dbad1b2eff0c34a3c451d2a2d19bd35a17435287b0e026d2f5`
 - Determinism: running `compose.py` twice produces byte-identical output
   (same SHA-256); running `main.ts` twice into separate clean directories
   produces byte-identical copies.
@@ -91,6 +92,8 @@ MAKEFUN_OUTPUT_DIR=/path/to/dir node main.ts
 
 ## Submission
 
-- Built in-window on 6 Dec 2026 (session started after the 07:00 WIB
+- Built in-window on 6 Dec 2026 (this session started after the 07:00 WIB
   open); repo created after the open under `kombeltugumuda-gif`.
 - Entry for [@blank56](https://make.fun) — no entry fee, no other account.
+- NOT submitted yet: submission waits for the user's visual tap on
+  `entry.png` (visual gate — never auto-submit a news image).

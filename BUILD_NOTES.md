@@ -190,7 +190,8 @@ Diwas, Ambedkar's 71st.
 - Public, homepage https://make.fun, topic `makefun`, default branch
   main, MIT LICENSE (SPDX-License-Identifier: MIT).
 - v1 pushed by the 07:10 WIB session (HEAD 2716dcbc...). v2 pushed by
-  this session — see commit SHA in the push log / repo verification.
+  this session: commit 34385bb8c7ea3ced0d5aa0815edd35aa79800abb
+  (this BUILD_NOTES update is a follow-up commit on top of it).
 - No `.makefun/owner.json`: the repo owner IS the GitHub login linked
   to @blank56, which proves ownership under the rules.
 

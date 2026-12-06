@@ -87,8 +87,7 @@ MAKEFUN_OUTPUT_DIR=/path/to/dir node main.ts
 - `assets/card-01.png` … `assets/card-15.png` — the 15 card illustrations
 - `assets/map.png` — the world map used at the bottom of the page
 - `LICENSE` — licence for this entry
-- `BUILD_NOTES.md` — local build notes (sources, verified numbers, DUE
-  vs confirmed, hashes; kept out of this repo)
+- `BUILD_NOTES.md` — sources, verified numbers, DUE vs confirmed, hashes
 
 ## Submission
 
